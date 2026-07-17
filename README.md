@@ -188,8 +188,8 @@ git push origin feature-name
 
 **Your Name**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
+- GitHub: https://github.com/Sejal10406
+- LinkedIn: https://www.linkedin.com/in/sejalmagadum/
 
 ---
 

@@ -1,0 +1,92 @@
+package classes;
+
+
+class ExceptionInvalidData extends Exception
+{
+	public ExceptionInvalidData(String msg)
+	{
+		super(msg);
+	}
+}
+
+public class Contact {
+	
+	 private int contactId;
+	 private String name;
+	 private String mobileNo;
+	 private String category;
+	 
+	 public Contact() {
+		// TODO Auto-generated constructor stub
+	}
+	 
+	
+	 
+	 public Contact(int contactId, String name, String mobileNo, String category) throws ExceptionInvalidData {
+		 this.contactId = contactId;
+		 this.name = name;
+		 this.mobileNo = mobileNo;
+		 this.category = category;
+			 
+	}
+
+
+	 @Override
+	public String toString() {
+		return "Contact [contactId=" + contactId + ", name=" + name + ", mobileNo=" + mobileNo + ", category="
+				+ category + "]";
+	}
+
+
+
+	 public void setContactId(int contactId) throws ExceptionInvalidData {
+		 if(contactId>0) {
+			 this.contactId = contactId;
+		 }
+		 else
+		 {
+			 throw new ExceptionInvalidData("Contact Id must be greater than 0");
+		 }
+	}
+	 public void setName(String name) throws ExceptionInvalidData {
+		 if(name!=null || name!="") {
+			 this.name = name;
+		 }
+		 else
+		 {
+			 throw new ExceptionInvalidData("Name can not have null or empty");
+		 }
+		
+	}
+	 public void setMobileNo(String mobileNo) throws ExceptionInvalidData {
+		 if(mobileNo.length() == 10) {
+			 this.mobileNo = mobileNo;
+		 }
+		 else
+		 {
+			 throw new ExceptionInvalidData("Mobile Number must contains exactly 10 numbers");
+		 }
+	}
+	 public void setCategory(String category) throws ExceptionInvalidData {
+		 if(category=="Family" || category=="Friend" || category=="Office") {
+			 this.category = category;
+		 }
+		 else
+		 {
+			 throw new ExceptionInvalidData("Category must be either Family, Friend, or Office.");
+		 }
+	}
+	 
+	 public int getContactId() {
+		return contactId;
+	}
+	 public String getName() {
+		return name;
+	}
+	 public String getMobileNo() {
+		return mobileNo;
+	}
+	 public String getCategory() {
+		return category;
+	}
+}

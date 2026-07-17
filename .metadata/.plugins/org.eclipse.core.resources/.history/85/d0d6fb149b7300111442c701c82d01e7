@@ -1,0 +1,59 @@
+package classes;
+
+public class Contact {
+	
+	 private int contactId;
+	 private String name;
+	 private String mobileNo;
+	 private String category;
+	 
+	 public Contact() {
+		// TODO Auto-generated constructor stub
+	}
+	 
+	
+	 
+	 public Contact(int contactId, String name, String mobileNo, String category) {
+		this.contactId = contactId;
+		this.name = name;
+		this.mobileNo = mobileNo;
+		this.category = category;
+	}
+
+
+	 @Override
+	public String toString() {
+		return "Contact [contactId=" + contactId + ", name=" + name + ", mobileNo=" + mobileNo + ", category="
+				+ category + "]";
+	}
+
+
+
+	 public void setContactId(int contactId) {
+		 if(contactId>0) {
+			 this.contactId = contactId;
+		 }
+	}
+	 public void setName(String name) {
+		this.name = name;
+	}
+	 public void setMobileNo(String mobileNo) {
+		this.mobileNo = mobileNo;
+	}
+	 public void setCategory(String category) {
+		this.category = category;
+	}
+	 
+	 public int getContactId() {
+		return contactId;
+	}
+	 public String getName() {
+		return name;
+	}
+	 public String getMobileNo() {
+		return mobileNo;
+	}
+	 public String getCategory() {
+		return category;
+	}
+}

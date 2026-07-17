@@ -1,0 +1,9 @@
+package classes;
+
+public class Contact {
+	
+	 private int contactId;
+	 private String name;
+	 private String mobileNo;
+	 private String category;
+}
